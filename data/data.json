@@ -1,0 +1,519 @@
+{
+    "unternehmen": {
+        "name": "TechCorp GmbH",
+        "gruendungsjahr": 2010,
+        "standorte": [
+            {
+                "id": 1,
+                "stadt": "Berlin",
+                "land": "Deutschland",
+                "mitarbeiter": 250,
+                "abteilungen": [
+                    {
+                        "name": "Entwicklung",
+                        "leiter": {
+                            "vorname": "Anna",
+                            "nachname": "Schmidt",
+                            "alter": 42,
+                            "kontakt": {
+                                "email": "anna.schmidt@techcorp.de",
+                                "telefon": "+49 30 12345678",
+                                "adresse": {
+                                    "strasse": "Hauptstraße 123",
+                                    "plz": "10115",
+                                    "stadt": "Berlin"
+                                }
+                            }
+                        },
+                        "teams": [
+                            {
+                                "teamname": "Frontend",
+                                "mitglieder": 8,
+                                "projekte": [
+                                    {
+                                        "projektname": "WebApp Relaunch",
+                                        "budget": 150000,
+                                        "status": "aktiv",
+                                        "technologien": [
+                                            "React",
+                                            "TypeScript",
+                                            "Next.js"
+                                        ],
+                                        "meilensteine": [
+                                            {
+                                                "name": "Design Completion",
+                                                "datum": "2024-01-15",
+                                                "erreicht": true,
+                                                "verantwortliche": [
+                                                    "Maria Weber",
+                                                    "Tom Klein"
+                                                ]
+                                            },
+                                            {
+                                                "name": "Beta Release",
+                                                "datum": "2024-03-20",
+                                                "erreicht": false,
+                                                "unteraufgaben": [
+                                                    {
+                                                        "id": 1,
+                                                        "beschreibung": "Testing",
+                                                        "prioritaet": "hoch"
+                                                    },
+                                                    {
+                                                        "id": 2,
+                                                        "beschreibung": "Bugfixing",
+                                                        "prioritaet": "mittel"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "teamname": "Backend",
+                                "mitglieder": 12,
+                                "projekte": [
+                                    {
+                                        "projektname": "API Migration",
+                                        "budget": 200000,
+                                        "status": "in Planung",
+                                        "technologien": [
+                                            "Python",
+                                            "FastAPI",
+                                            "PostgreSQL"
+                                        ],
+                                        "risiken": [
+                                            {
+                                                "typ": "Technisch",
+                                                "beschreibung": "Datenmigration komplex",
+                                                "wahrscheinlichkeit": 0.7,
+                                                "auswirkung": "hoch"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Vertrieb",
+                        "leiter": {
+                            "vorname": "Michael",
+                            "nachname": "Müller",
+                            "alter": 38,
+                            "kontakt": {
+                                "email": "michael.mueller@techcorp.de",
+                                "telefon": "+49 30 87654321"
+                            }
+                        },
+                        "kunden": [
+                            {
+                                "kundenId": "K001",
+                                "firmenname": "AutoMotiv AG",
+                                "branche": "Automotive",
+                                "vertraege": [
+                                    {
+                                        "vertragsId": "V2024-001",
+                                        "startdatum": "2024-01-01",
+                                        "laufzeit": 24,
+                                        "wert": 500000,
+                                        "leistungen": [
+                                            {
+                                                "bezeichnung": "Cloud Hosting",
+                                                "monatlicheKosten": 15000,
+                                                "ressourcen": {
+                                                    "cpu": "32 Cores",
+                                                    "ram": "128 GB",
+                                                    "speicher": "2 TB SSD"
+                                                }
+                                            },
+                                            {
+                                                "bezeichnung": "Support",
+                                                "monatlicheKosten": 5000,
+                                                "sla": {
+                                                    "verfuegbarkeit": 99.9,
+                                                    "reaktionszeit": "1 Stunde",
+                                                    "support_zeiten": "24/7"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "kundenId": "K002",
+                                "firmenname": "FinanzPro GmbH",
+                                "branche": "Finanzdienstleistungen",
+                                "vertraege": [
+                                    {
+                                        "vertragsId": "V2024-002",
+                                        "startdatum": "2024-02-15",
+                                        "laufzeit": 36,
+                                        "wert": 750000,
+                                        "leistungen": [
+                                            {
+                                                "bezeichnung": "Softwareentwicklung",
+                                                "monatlicheKosten": 18000,
+                                                "ressourcen": {
+                                                    "entwickler": 5,
+                                                    "technologien": [
+                                                        "Java",
+                                                        "Spring Boot",
+                                                        "Angular"
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "kundenId": "K003",
+                                "firmenname": "HealthTech Solutions",
+                                "branche": "Gesundheitswesen",
+                                "vertraege": [
+                                    {
+                                        "vertragsId": "V2024-003",
+                                        "startdatum": "2024-03-01",
+                                        "laufzeit": 12,
+                                        "wert": 300000,
+                                        "leistungen": [
+                                            {
+                                                "bezeichnung": "Beratung",
+                                                "monatlicheKosten": 25000,
+                                                "ressourcen": {
+                                                    "berater": 3,
+                                                    "spezialisierung": "DSGVO-Compliance"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "HR",
+                        "leiter": {
+                            "vorname": "Sarah",
+                            "nachname": "Fischer",
+                            "alter": 35,
+                            "kontakt": {
+                                "email": "sarah.fischer@techcorp.de",
+                                "telefon": "+49 30 11223344"
+                            }
+                        },
+                        "mitarbeiter_entwicklung": [
+                            {
+                                "programm": "Weiterbildung",
+                                "teilnehmer": 45,
+                                "kurse": [
+                                    "Agile Methoden",
+                                    "Cloud Computing",
+                                    "Leadership"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Marketing",
+                        "leiter": {
+                            "vorname": "Julia",
+                            "nachname": "Becker",
+                            "alter": 33,
+                            "kontakt": {
+                                "email": "julia.becker@techcorp.de",
+                                "telefon": "+49 30 99887766"
+                            }
+                        },
+                        "kampagnen": [
+                            {
+                                "name": "Digital Transformation 2024",
+                                "budget": 150000,
+                                "kanaele": [
+                                    "LinkedIn",
+                                    "Google Ads",
+                                    "Fachmagazine"
+                                ],
+                                "kpi": {
+                                    "leads": 500,
+                                    "conversion_rate": 12.5
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "stadt": "München",
+                "land": "Deutschland",
+                "mitarbeiter": 180,
+                "abteilungen": [
+                    {
+                        "name": "Forschung",
+                        "budget": 2000000,
+                        "projekte": [
+                            {
+                                "name": "KI-Algorithmen",
+                                "forscher": [
+                                    {
+                                        "name": "Dr. Lisa Wagner",
+                                        "fachgebiet": "Machine Learning",
+                                        "publikationen": [
+                                            {
+                                                "titel": "Deep Learning in Production",
+                                                "jahr": 2023,
+                                                "zitationen": 45,
+                                                "koautoren": [
+                                                    "Prof. Schmidt",
+                                                    "Dr. Chen"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "Dr. Klaus Berger",
+                                        "fachgebiet": "Natural Language Processing",
+                                        "publikationen": [
+                                            {
+                                                "titel": "Transformers for German Language",
+                                                "jahr": 2024,
+                                                "zitationen": 12,
+                                                "koautoren": [
+                                                    "Dr. Wagner"
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "Blockchain Research",
+                                "forscher": [
+                                    {
+                                        "name": "Dr. Thomas Meyer",
+                                        "fachgebiet": "Distributed Systems",
+                                        "publikationen": [
+                                            {
+                                                "titel": "Scalable Blockchain Solutions",
+                                                "jahr": 2023,
+                                                "zitationen": 78,
+                                                "koautoren": [
+                                                    "Prof. Lee",
+                                                    "Dr. Patel"
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Innovation Lab",
+                        "leiter": {
+                            "vorname": "Max",
+                            "nachname": "Hoffmann",
+                            "alter": 40,
+                            "kontakt": {
+                                "email": "max.hoffmann@techcorp.de",
+                                "telefon": "+49 89 12345678"
+                            }
+                        },
+                        "prototypen": [
+                            {
+                                "name": "Smart Office Assistant",
+                                "status": "Testing",
+                                "investition": 120000
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "stadt": "Hamburg",
+                "land": "Deutschland",
+                "mitarbeiter": 95,
+                "abteilungen": [
+                    {
+                        "name": "Kundenservice",
+                        "leiter": {
+                            "vorname": "Petra",
+                            "nachname": "Schulz",
+                            "alter": 44,
+                            "kontakt": {
+                                "email": "petra.schulz@techcorp.de",
+                                "telefon": "+49 40 55667788"
+                            }
+                        },
+                        "tickets": {
+                            "gesamt": 1250,
+                            "geloest": 1100,
+                            "durchschnittliche_bearbeitungszeit": "4.5 Stunden"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "stadt": "Frankfurt",
+                "land": "Deutschland",
+                "mitarbeiter": 120,
+                "abteilungen": [
+                    {
+                        "name": "Finanzen",
+                        "leiter": {
+                            "vorname": "Robert",
+                            "nachname": "Klein",
+                            "alter": 48,
+                            "kontakt": {
+                                "email": "robert.klein@techcorp.de",
+                                "telefon": "+49 69 33445566"
+                            }
+                        },
+                        "controlling": {
+                            "budgetueberwachung": "aktiv",
+                            "prognose_genauigkeit": 94.2
+                        }
+                    }
+                ]
+            }
+        ],
+        "finanzen": {
+            "jahresumsatz": 15000000,
+            "quartale": [
+                {
+                    "quartal": "Q1",
+                    "jahr": 2024,
+                    "umsatz": 3500000,
+                    "kosten": {
+                        "personal": 2000000,
+                        "infrastruktur": 500000,
+                        "marketing": 300000,
+                        "details": {
+                            "gehaelter": {
+                                "entwicklung": 1200000,
+                                "vertrieb": 500000,
+                                "verwaltung": 300000
+                            },
+                            "server": {
+                                "cloud_kosten": 350000,
+                                "lizenzen": 150000
+                            }
+                        }
+                    },
+                    "gewinn": 700000
+                },
+                {
+                    "quartal": "Q2",
+                    "jahr": 2024,
+                    "umsatz": 3800000,
+                    "kosten": {
+                        "personal": 2100000,
+                        "infrastruktur": 520000,
+                        "marketing": 350000,
+                        "details": {
+                            "gehaelter": {
+                                "entwicklung": 1250000,
+                                "vertrieb": 550000,
+                                "verwaltung": 300000
+                            },
+                            "server": {
+                                "cloud_kosten": 370000,
+                                "lizenzen": 150000
+                            }
+                        }
+                    },
+                    "gewinn": 830000
+                },
+                {
+                    "quartal": "Q3",
+                    "jahr": 2024,
+                    "umsatz": 4100000,
+                    "kosten": {
+                        "personal": 2200000,
+                        "infrastruktur": 550000,
+                        "marketing": 400000,
+                        "details": {
+                            "gehaelter": {
+                                "entwicklung": 1300000,
+                                "vertrieb": 600000,
+                                "verwaltung": 300000
+                            },
+                            "server": {
+                                "cloud_kosten": 400000,
+                                "lizenzen": 150000
+                            }
+                        }
+                    },
+                    "gewinn": 950000
+                },
+                {
+                    "quartal": "Q4",
+                    "jahr": 2024,
+                    "umsatz": 3600000,
+                    "kosten": {
+                        "personal": 2150000,
+                        "infrastruktur": 530000,
+                        "marketing": 320000,
+                        "details": {
+                            "gehaelter": {
+                                "entwicklung": 1280000,
+                                "vertrieb": 570000,
+                                "verwaltung": 300000
+                            },
+                            "server": {
+                                "cloud_kosten": 380000,
+                                "lizenzen": 150000
+                            }
+                        }
+                    },
+                    "gewinn": 600000
+                }
+            ],
+            "investitionen": [
+                {
+                    "bereich": "Infrastruktur",
+                    "betrag": 800000,
+                    "jahr": 2024,
+                    "beschreibung": "Neues Rechenzentrum"
+                },
+                {
+                    "bereich": "F&E",
+                    "betrag": 1200000,
+                    "jahr": 2024,
+                    "beschreibung": "KI-Forschung"
+                }
+            ]
+        },
+        "partner": [
+            {
+                "name": "CloudProvider AG",
+                "typ": "Technologie",
+                "seit": 2015,
+                "vertragswert": 2000000
+            },
+            {
+                "name": "Consulting Partners GmbH",
+                "typ": "Beratung",
+                "seit": 2018,
+                "vertragswert": 500000
+            }
+        ],
+        "zertifizierungen": [
+            {
+                "name": "ISO 27001",
+                "gueltig_bis": "2025-12-31",
+                "bereich": "Informationssicherheit"
+            },
+            {
+                "name": "ISO 9001",
+                "gueltig_bis": "2026-06-30",
+                "bereich": "Qualitätsmanagement"
+            }
+        ]
+    }
+}
